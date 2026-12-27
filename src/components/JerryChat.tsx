@@ -164,11 +164,11 @@ export default function JerryChat() {
                   <div
                     className={
                       m.role === 'user'
-                        ? 'max-w-[82%] px-3.5 py-2.5 rounded-2xl rounded-br-md bg-[#2563eb] text-white text-sm leading-relaxed'
-                        : 'max-w-[82%] px-3.5 py-2.5 rounded-2xl rounded-bl-md bg-white text-black text-sm leading-relaxed'
+                        ? 'max-w-[82%] px-3.5 py-2.5 rounded-2xl rounded-br-md bg-[#2563eb] text-white text-sm leading-relaxed break-words [overflow-wrap:anywhere]'
+                        : 'max-w-[82%] px-3.5 py-2.5 rounded-2xl rounded-bl-md bg-white text-black text-sm leading-relaxed break-words [overflow-wrap:anywhere]'
                     }
                   >
-                    {m.content}
+                    {m.content.replace(/\*+/g, '').replace(/^#+\s*/gm, '')}
                   </div>
                 </motion.div>
               ))}
