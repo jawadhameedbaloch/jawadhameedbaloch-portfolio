@@ -144,7 +144,7 @@ export default function JerryChat() {
               <JerryIcon size={40} />
               <div className="flex-1 min-w-0">
                 <p className="text-white font-semibold leading-tight">Jerry</p>
-                <p className="text-[11px] text-white/60 leading-tight">● Online — ask about Jawad</p>
+                <p className="text-[11px] text-emerald-400 leading-tight">● Online — ask about Jawad</p>
               </div>
               <button onClick={() => setOpen(false)} aria-label="Close chat" className="text-white/60 hover:text-white p-1">
                 <X size={20} />
